@@ -21,6 +21,8 @@ is no issue on the list, please enter one and assign it to yourself.
     git branch issxxx
     git checkout issxxx
 
+**NEVER** branch off from `master` branch as this will affect tagging and version numbering. Also, please note that `master` branch is updated once a week and is considerably lagging behind `develop` branch.
+
 3\. Make sure you updated the make script and that solution acutally builds:
 
     cd $RVS

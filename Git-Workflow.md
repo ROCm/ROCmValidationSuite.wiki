@@ -9,7 +9,7 @@ Please follow this procedure:
     git checkout develop
     git pull
 
-2\. Create your feature branch. The branch should be named iss_xxx_ where xxx stands
+2\. Create your feature branch. The branch should be named issxxx where xxx stands
 for issue number #xxx against which you are entering your changes. If there
 is no issue on the list, please enter one and assign it to yourself.
 
@@ -70,9 +70,9 @@ Stage and comit your post-merge changes:
 3\. **IMPORTANT** adjust "base" and "compare" fields so that it reads:
 `base: develop  -  compare: issxxx`
 
-4\. Enter Pull request
+## 3.3 Enter Pull request
 
-## 3.3 Submitting Fixes
+## 3.4 Submitting Fixes
 
 ## 3.4 Merging
 

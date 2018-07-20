@@ -1,6 +1,11 @@
-## 1 Introduction
+# 1 Introduction
+RVS Git workflow has these basic phases:
 
-## 2 Creating your feature branch
+- Creating your feature branch
+- Pull request process
+- Merging and closure
+
+# 2 Creating your feature branch
 
 Please follow this procedure:
 
@@ -65,14 +70,44 @@ Stage and comit your post-merge changes:
 
 1\. Go the the RVS GitHub site and click "Code" -> "Branches".
 
-2\. Click "New pull request" button next to your iss_xxx_ branch
+2\. Click "New pull request" button next to your issxxx branch
 
 3\. **IMPORTANT** adjust "base" and "compare" fields so that it reads:
 `base: develop  -  compare: issxxx`
 
-## 3.3 Enter Pull request
+## 3.3 Entering Pull Request details
+1\. Enter short description of the changes (e.g., "Changes as per issue #xxx)
+
+2\. Enter info on how to test (e.g., `bin/rvs -d 3 -c conf/test_xxx.conf`)
+
+3.\ Assign label (enough is only module you are working on)
+
+4\. Request review from your peer
+
+Wait for your peer to perform the review. If changes are requested proceed with `3.4 Submitting Fixes`
+If pull request is approved proceed with `4 Merging and Closure`
 
 ## 3.4 Submitting Fixes
+You may directly edit, stage, commit and push your changes onto existing origin feature branch.
+Please do not create new branch of pull request.
 
-## 3.4 Merging
+# 4 Merging and Closure
+If your request is approved:
 
+1\. Click purple "Merge" button. Your changes will be merged into `develop`. Your pull request will be automatically closed.
+
+2\. Click "Delete branch" button to remove your feature branch from GitHub
+
+3\. Go to your working folder and synchronize your local `develop` branch:
+
+    git checkout develop
+    git pull
+
+Observe that your changes have propagated to your local `develop` branch.
+
+4\. Delete your local feature branch as this is no longer needed:
+
+    git branch -d issxxx
+
+
+    

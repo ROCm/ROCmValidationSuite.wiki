@@ -82,9 +82,9 @@ Stage and comit your post-merge changes:
 
 2\. Enter info on how to test (e.g., `bin/rvs -d 3 -c conf/test_xxx.conf`)
 
-3.\ Assign label (enough is only module you are working on)
+3\. Assign label (enough is only module you are working on)
 
-4.\ Request review from your peer
+4\. Request review from your peer
 
 Wait for your peer to perform the review. If changes are requested proceed with `3.4 Submitting Fixes`
 If pull request is approved proceed with `4 Merging and Closure`

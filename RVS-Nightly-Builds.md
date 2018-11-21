@@ -4,7 +4,7 @@ In order to re-create overnight build setup please follow these steps:
 
 1. checkout latest develop branch
 2. copy files `rvsnightly.sh` and `rvs_ctest_nightly.cmake` into your build folder
-3. add chron task by typing `chrontab -e` and edit setting to include:
+3. add cron task by typing `crontab -e` and edit setting to include:
 
     `0 23 * * * /work/rvsnightly/rvsnightly.sh`
 

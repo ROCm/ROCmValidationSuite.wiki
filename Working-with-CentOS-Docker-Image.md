@@ -7,7 +7,7 @@ This folder will be your working source folder for CentOS development.
 cd /work/<yoursubtree>
 mkdir centos
 cd centos
-git clone -b <yorur_branc> https://github.com/ROCm-Developer-Tools/ROCmValidationSuite.git
+git clone -b <your_brachc> https://github.com/ROCm-Developer-Tools/ROCmValidationSuite.git
 ```
 Start docker CentOS and init environment like this:
 

@@ -4,7 +4,7 @@ Nightly builds are configured on box `prj47-rack-07` in folder `/work/rvs_batch_
 In order to re-create overnight build setup please follow these steps:
 
 1. checkout latest develop branch
-2. copy folder `rvs_batch_scripts` unto `/work/rvs_batch_scripts`
+2. copy folder `rvs_batch_scripts` into `/work/rvs_batch_scripts`
 3. add cron job by typing `crontab -e` and edit settings to include:
 
     `0 5 * * * /work/rvs_batch_scripts/rvs_cron.sh`

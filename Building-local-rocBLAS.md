@@ -1,5 +1,13 @@
 In order to speed up RVS build, you may want to permanently install rocBLAS on your system.
-In order to do this follow these steps:
+
+## Installing pre-built packages
+```
+sudo apt-get update
+sudo apt-get install rocblas
+```
+## Building rocBLAS from source
+In order to build rocBLAS from source follow these steps:
+
 ### Clone rocBLAS
 Clone rocBLAS repository:
 ```

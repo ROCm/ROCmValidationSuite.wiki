@@ -13,7 +13,7 @@ Start docker CentOS and init environment like this:
 
 ```
 # from host:
-sudo docker run --privileged=true -it --network=host --device=/dev/kfd --device=/dev/dri --group-add video -v /work/<yoursubtree>/centos/ROCmValidationSuite:/work/rvs -v /home/user1:/home/root d4fb34eba628
+sudo docker run --privileged=true --rm -it --network=host --device=/dev/kfd --device=/dev/dri --group-add video -v /work/<yoursubtree>/centos/ROCmValidationSuite:/work/rvs -v /home/user1:/home/root 88e8c5704c2e
 
 # once CentOS prompt shows up, init environment:
 scl enable devtoolset-7 bash

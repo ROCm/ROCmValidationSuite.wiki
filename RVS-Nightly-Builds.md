@@ -5,7 +5,7 @@ In order to re-create overnight build setup please follow these steps:
 
 1. checkout latest develop branch
 2. copy folder `rvs_batch_scripts` into `/work/rvs_batch_scripts`
-3. add cron job by typing `crontab -e` and edit settings to include:
+3. add cron job by typing `sudo crontab -e` and edit settings to include:
 
     `0 5 * * * /work/rvs_batch_scripts/rvs_cron.sh`
 
